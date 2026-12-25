@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Laptob",
+        "price": 25000000,
+        "quantity": 5
+    },
+    {
+        "id": 3,
+        "name": "Keyboard",
+        "price": 1200000,
+        "quantity": 8
+    },
+    {
+        "id": 4,
+        "name": "TestProduct",
+        "price": 254000,
+        "quantity": 7
+    },
+    {
+        "id": 5,
+        "name": "NewProduct",
+        "price": 12000,
+        "quantity": 24
+    }
+]

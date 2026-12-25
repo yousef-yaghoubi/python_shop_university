@@ -1,0 +1,14 @@
+[
+    {
+        "username": "yousef1307",
+        "products": [
+            {
+                "product_id": 4,
+                "name": "TestProduct",
+                "quantity": 5,
+                "price": 254000
+            }
+        ],
+        "total": 1270000
+    }
+]
